@@ -1,0 +1,20 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+artigo/log*.txt
+artigo/artigo_sbc.pdf
+
+# Course material and the assignment template are not part of this repo
+Aula_Conteudo/
+overleaf_template.pdf
+
+# The empty assignment notebook, kept only locally
+Projeto_1_Hagen_Poiseuille_FEniCSx.ipynb
