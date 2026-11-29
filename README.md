@@ -18,7 +18,7 @@ The parabola itself is easy. What makes the exercise worth doing is watching the
 <p align="center">
   <img src="figuras/esquema_hp.png" alt="Tube geometry with the parabolic profile, the pressure gradient and a cross-section speed map" width="980">
 </p>
-<p align="center"><sub>The tube and the variables. On the right, $v(r)/v_{\max}$ across a section.</sub></p>
+<p align="center"><sub>The tube and the variables. The right panel maps v(r)/v_max across a section.</sub></p>
 
 A tube of radius $a = 5$ mm and length $l = 0.10$ m carries water ($\eta = 10^{-3}$ Pa·s, $\rho = 10^3$ kg/m³) under a pressure drop $\Delta p = 2$ Pa. The flow is axisymmetric and fully developed, so the velocity has a single axial component that depends only on $r$:
 
@@ -57,7 +57,7 @@ The weight $r$ comes from the cylindrical Jacobian, $dA = 2\pi r\,dr$. It also r
 
 ### Velocity profile
 
-At $N = 8$ the P1 nodes sit on the analytical parabola. What matters is not whether the curve looks right on one mesh, but how the error moves when the mesh changes.
+At $N = 8$ the P1 nodes sit on the analytical parabola. The agreement on a single mesh proves little. What tells you the method behaves is the error under refinement.
 
 <p align="center">
   <img src="figuras/perfil_hp.png" alt="Radial velocity profile: analytical solution and P1 finite element solution" width="520">
