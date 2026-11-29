@@ -42,6 +42,11 @@ $$
 
 The weight $r$ comes from the cylindrical Jacobian, $dA = 2\pi r\,dr$. It also removes the boundary term at $r = 0$ on its own, so the only Dirichlet condition is $v(a) = 0$.
 
+<p align="center">
+  <img src="figuras/esquema_hp_3d.png" alt="Three-dimensional tube with the parabolic velocity surface at the outlet" width="880">
+</p>
+<p align="center"><sub>The profile as a surface at the outlet. The tip is v_max, the rim is the no-slip wall.</sub></p>
+
 ## Results
 
 | Quantity | Value |
@@ -99,7 +104,8 @@ Doubling $\Delta p$ doubles $Q$. Doubling $\eta$ halves it. A 10% increase in ra
 │   ├── sbc.bst
 │   └── figuras/
 └── figuras/                                             # figures and README artwork
-    ├── esquema.py                                       # redraws the schematic and the gif
+    ├── esquema.py                                       # schematic and particle animation
+    ├── esquema_3d.py                                    # 3D view
     └── *.png, *.gif
 ```
 
@@ -128,10 +134,11 @@ Two passes are needed because the first one leaves the cross-references unresolv
 
 ## Regenerating the artwork
 
-`figuras/esquema.py` draws the tube schematic and the animation. It only needs matplotlib and Pillow.
+`figuras/esquema.py` draws the tube schematic and the animation, and `figuras/esquema_3d.py` draws the 3D view. Both need only matplotlib and Pillow.
 
 ```bash
 python figuras/esquema.py
+python figuras/esquema_3d.py
 ```
 
 ## A note on the solver
