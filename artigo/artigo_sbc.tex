@@ -101,7 +101,7 @@ O objetivo é obter a solução de Hagen-Poiseuille, resolvê-la pelo MEF e medi
 
 Considere um tubo de raio $a$ e comprimento $l$, com um fluido newtoniano de
 viscosidade dinâmica $\eta$. As pressões nas seções de entrada e saída são
-$p_1$ e $p_2$, com $p_1>p_2$. Adotamos as hipóteses usuais: fluido incompressível, regime estacionário, escoamento laminar e simetria em torno do eixo. Supomos também que o perfil está totalmente desenvolvido. Com os parâmetros adotados (Tabela~\ref{tab:param}), porém, essa hipótese é uma idealização, pois $l/D=10$, com $D=2a$, e $Re=625$ dão $L_e\approx0{,}06\,Re\,D\approx0{,}375$~m, quase quatro vezes o comprimento do tubo. O modelo descreve a região desenvolvida, não a entrada real, o que não afeta a verificação, que compara o MEF com a solução do mesmo modelo.
+$p_1$ e $p_2$, com $p_1>p_2$. Adotamos as hipóteses usuais: fluido incompressível, regime estacionário, escoamento laminar e simetria em torno do eixo. Supomos também que o perfil está totalmente desenvolvido. Com os parâmetros adotados (Tabela~\ref{tab:param}), no entanto, essa hipótese é uma idealização, pois $l/D=10$, com $D=2a$, e $Re=625$ dão $L_e\approx0{,}06\,Re\,D\approx0{,}375$~m, quase quatro vezes o comprimento do tubo. O modelo descreve a região desenvolvida, não a entrada real, o que não afeta a verificação, que compara o MEF com a solução do mesmo modelo.
 
 Com o eixo $z$ na direção do escoamento e $r$ na direção radial, a velocidade
 tem apenas a componente axial e depende somente de $r$.
@@ -207,8 +207,8 @@ para toda função teste admissível.
 
 O peso $r$ anula o termo de fronteira em $r=0$, de modo que nenhuma condição
 precisa ser imposta ali. A simetria \eqref{eq:simetria} não é imposta pela
-forma fraca: ela é propriedade da solução exata, que decorre da equação
-diferencial e da regularidade em $r=0$; a solução $P_1$ a atinge apenas no
+forma fraca. Ela é propriedade da solução exata, que decorre da equação
+diferencial e da regularidade em $r=0$. A solução $P_1$ a atinge apenas no
 limite. O fator $r$ também não é arbitrário. Ele é o jacobiano da mudança para
 coordenadas cilíndricas, pois a área de uma coroa de raio $r$ e espessura $dr$
 é $dA=2\pi r\,dr$. A forma \eqref{eq:fraca} é a forma tridimensional
